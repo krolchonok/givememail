@@ -1,0 +1,61 @@
+{
+  "name": "email-extractor",
+  "displayName": "Email Extractor",
+  "description": "Extract email addresses from text in VS Code",
+  "version": "0.0.2",
+  "publisher": "your-publisher-name",
+  "author": {
+    "name": "Your Name"
+  },
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "extract",
+    "parser",
+    "text processing",
+    "utility"
+  ],
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "email-extractor.extractFromSelection",
+        "title": "Extract Emails from Selection"
+      },
+      {
+        "command": "email-extractor.extractFromDocument",
+        "title": "Extract Emails from Document"
+      },
+      {
+        "command": "email-extractor.extractByDomain",
+        "title": "Extract Emails by Domain"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.104.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "@typescript-eslint/eslint-plugin": "^8.45.0",
+    "@typescript-eslint/parser": "^8.45.0",
+    "eslint": "^9.36.0",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
